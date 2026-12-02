@@ -19,5 +19,5 @@ Junior IT con focus su **cybersecurity e sviluppo web**. Realizzo siti e piccole
 **Altro:** collaudo su più dispositivi, SEO di base, GDPR e cookie, guide d'uso per i clienti, lavoro con strumenti di AI
 
 ## Contatti
-Napoli · disponibile da subito, part time o full remote
+Napoli  
 [LinkedIn](https://www.linkedin.com/in/arturo-maria-muroli-a22303233/) · [arturomuroli@icloud.com](mailto:arturomuroli@icloud.com)
